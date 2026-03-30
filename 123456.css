@@ -40,3 +40,26 @@ h1 {
     width: 100%;
 }
 
+:root {
+  --main-color: #4CAF50; /* or whatever you used in class */
+}
+
+button {
+  background-color: var(--main-color);
+  color: white;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  background-color: white;
+  color: var(--main-color);
+  border: 2px solid var(--main-color);
+  cursor: pointer;
+}
+
+
+

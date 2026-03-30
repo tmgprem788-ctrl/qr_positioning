@@ -21,6 +21,19 @@ function startScanner() {
         function (text) {
             const place = JSON.parse(text);
             showMarkerAt(place.top, place.left);
+            
+
+            function handleScannedData(data) {
+    const item = JSON.parse(data);
+
+    document.getElementById("item-name").textContent = "Name: " + item.name;
+    document.getElementById("item-store").textContent = "In store: " + (item.in_store ? "Yes" : "No");
+    document.getElementById("item-price").textContent = "Price: €" + item.price;
+}
+
+
+
+
             toggleScanner();
         }
     ).catch(function (err) {
